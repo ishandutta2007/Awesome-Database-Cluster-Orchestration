@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Cluster Management](https://mongodb.com)**  
-
-  Multi-cloud database orchestration service automating replica-set elections, horizontal range/hashed sharding, predictive workload auto-scaling, and rolling zero-downtime upgrades.
-
-
-
-- **[CockroachDB Cloud](https://cockroachlabs.com)**  
-
-  Managed distributed SQL cluster platform featuring Raft-based consensus replication, automated multi-region data placement, and self-healing survivability across zone or region outages.
-
-
-
-- **[PlanetScale](https://planetscale.com)**  
-
-  Serverless and dedicated MySQL orchestration platform powered by Vitess offering non-blocking schema migrations, database branching, online resharding, and sub-millisecond performance.
-
-
-
-- **[YugabyteDB Aeon (Managed)](https://yugabyte.com)**  
-
-  Managed distributed PostgreSQL-compatible SQL platform automating synchronous multi-zone replication, automatic tablet splitting, and read-replica cluster scaling.
-
-
-
-- **[TiDB Cloud (PingCAP)](https://pingcap.com)**  
-
-  Fully managed distributed HTAP database separating stateless SQL compute, transactional TiKV storage, and columnar TiFlash nodes with elastic auto-scaling.
-
-
-
-- **[Couchbase Capella](https://couchbase.com)**  
-
-  Cloud-native distributed NoSQL platform uniting multi-dimensional scaling (MDS) across data, index, query, and search nodes with automated cross-datacenter replication (XDCR).
-
-
-
-- **[DataStax Astra DB](https://datastax.com)**  
-
-  Serverless, multi-cloud Apache Cassandra-as-a-Service eliminating manual token-ring rebalancing, compaction tuning, and node-level cluster orchestration.
-
-
-
-- **[Redis Cloud (Redis Enterprise)](https://redis.io)**  
-
-  Managed clustered in-memory database supporting active-active CRDT geo-replication, dynamic shard rebalancing, and automated failover with sub-millisecond latency.
-
-
-
-- **[Aiven](https://aiven.io)**  
-
-  Multi-cloud managed open-source data platform orchestrating clustered PostgreSQL, MySQL, Valkey/Redis, Apache Kafka, ClickHouse, and OpenSearch across AWS, GCP, and Azure.
-
-
-
-- **[ScaleGrid](https://scalegrid.io)**  
-
-  Multi-cloud DBaaS orchestration platform offering full admin control, custom disk sizing, and automated HA clustering for MongoDB, Redis, MySQL, and PostgreSQL.
+| Product | Description | Pricing | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[MongoDB Atlas Cluster Management](https://mongodb.com)** | Multi-cloud database orchestration service automating replica-set elections, horizontal range/hashed sharding, predictive workload auto-scaling, and rolling zero-downtime upgrades. | Flex starts at ~$0.011/hr (capped ~$30/mo); Dedicated (M10) starts at ~$0.08/hr (~$56.94/mo) | Forever-free M0 tier: 512 MB storage, shared RAM & vCPU, no automated backups | ~$20.7B–$21.0B market cap (~$2.46B FY26 revenue) |
+| **[CockroachDB Cloud](https://cockroachlabs.com)** | Managed distributed SQL cluster platform featuring Raft-based consensus replication, automated multi-region data placement, and self-healing survivability across zone or region outages. | Standard starts at ~$0.092/vCPU-hr (~$203/mo baseline); Mission Critical at ~$0.162/vCPU-hr | $400 free credits for new accounts (no permanent free tier) | $5.0B valuation (~$30M+ est. ARR) |
+| **[Aiven](https://aiven.io)** | Multi-cloud managed open-source data platform orchestrating clustered PostgreSQL, MySQL, Valkey/Redis, Apache Kafka, ClickHouse, and OpenSearch across AWS, GCP, and Azure. | Developer tier starts at $5/mo (PostgreSQL/MySQL); Production clusters start at ~$290+/mo | Always-free tier (1 per service type): PostgreSQL (1 CPU, 1 GB RAM, 1 GB disk, 20 conns), Kafka (250 KiB/s, 5 topics), OpenSearch (4 GB RAM, 20 GB disk), Valkey (1 GB RAM); plus 30-day $300 trial | $3.0B valuation (~$109M ARR) |
+| **[TiDB Cloud (PingCAP)](https://pingcap.com)** | Fully managed distributed HTAP database separating stateless SQL compute, transactional TiKV storage, and columnar TiFlash nodes with elastic auto-scaling. | Starter pay-as-you-go from $0.10/1M RUs & $0.20/GiB-mo; Essential starts at $400/mo; Premium at $1,800/mo | Forever-free Starter tier (up to 5 instances/org): 5 GiB row + 5 GiB columnar storage & 50M RUs/mo per instance (25 GiB / 250M RUs total) | $3.0B valuation (~$13M–$70M est. ARR) |
+| **[Redis Cloud (Redis Enterprise)](https://redis.io)** | Managed clustered in-memory database supporting active-active CRDT geo-replication, dynamic shard rebalancing, and automated failover with sub-millisecond latency. | Essentials starts at $5/mo (250 MB); Pro starts at $200/mo minimum | Always-free tier: 30 MB memory, 100 ops/sec, 30 concurrent connections, 5 GB/mo bandwidth | $2.0B valuation ($300M+ ARR) |
+| **[DataStax Astra DB](https://datastax.com)** | Serverless, multi-cloud Apache Cassandra-as-a-Service eliminating manual token-ring rebalancing, compaction tuning, and node-level cluster orchestration. | Pay-as-you-go per RRU/WRU, storage, and data transfer ($0 base fee); Enterprise custom annual contract | Monthly free credits (~20M–25M ops & 25–40 GB storage), max 5 serverless DBs, single-region, hibernates/deletes after 30 days inactivity | $1.6B peak private valuation (acquired by IBM in 2025) |
+| **[YugabyteDB Aeon (Managed)](https://yugabyte.com)** | Managed distributed PostgreSQL-compatible SQL platform automating synchronous multi-zone replication, automatic tablet splitting, and read-replica cluster scaling. | Standard starts at $125/vCPU-mo; Professional starts at $167/vCPU-mo (+$0.10/GB-mo storage) | Free Serverless Postgres: up to 2 vCPU, 16 GiB RAM, 100 GiB storage (no credit card); Sandbox pauses after 10 days, deleted after 15 days | $1.3B valuation (~$45M–$100M est. ARR) |
+| **[Couchbase Capella](https://couchbase.com)** | Cloud-native distributed NoSQL platform uniting multi-dimensional scaling (MDS) across data, index, query, and search nodes with automated cross-datacenter replication (XDCR). | Basic starts at ~$0.15/node-hr; Developer Pro at ~$0.35/node-hr; Enterprise at ~$0.49+/node-hr | Perpetual free tier: 1-node cluster (~8 GB RAM) with Data, Index, Query & Search services (must remain active) | ~$1.2B–$1.35B market cap (~$221M TTM revenue) |
+| **[PlanetScale](https://planetscale.com)** | Serverless and dedicated MySQL orchestration platform powered by Vitess offering non-blocking schema migrations, database branching, online resharding, and sub-millisecond performance. | Single-node Postgres starts at $5/mo (PS-5); HA Postgres at $15/mo; MySQL/Vitess at $39/mo; Metal at $50/mo | No free tier or free trial; self-serve Base plan capped at smaller SKUs until $100 cumulative invoices paid | ~$500M+ est. peak valuation (~$3M–$5M est. ARR) |
+| **[ScaleGrid](https://scalegrid.io)** | Multi-cloud DBaaS orchestration platform offering full admin control, custom disk sizing, and automated HA clustering for MongoDB, Redis, MySQL, and PostgreSQL. | Dedicated starts at $10–$12/mo (Redis), $13/mo (PostgreSQL), $18/mo (MongoDB), $23/mo (MySQL) | 7-day free trial (no credit card): 1 Micro standalone instance (Dedicated), Clone/Backup Peek/Scaling disabled; deleted after 7 days if unpaid | Undisclosed valuation (~$2.2M est. annual revenue) |
 
 
 
