@@ -59,93 +59,93 @@ The global Database-as-a-Service (DBaaS) and cloud database orchestration market
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[etcd](https://github.com/etcd-io/etcd)** [![GitHub stars](https://img.shields.io/github/stars/etcd-io/etcd?style=social&color=white)](https://github.com/etcd-io/etcd/stargazers)  
+- **[etcd](https://github.com/etcd-io/etcd)** [![GitHub_Stars](https://img.shields.io/github/stars/etcd-io/etcd?style=social&color=white)](https://github.com/etcd-io/etcd/stargazers)  
   Foundational distributed Raft consensus key-value store underpinning leader election, cluster membership, and split-brain prevention across database clusters.
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Distributed columnar OLAP engine leveraging ClickHouse Keeper (Raft consensus) for replicated tables, distributed shard queries, and zero-downtime cluster scaling.
 
-- **[TiDB](https://github.com/pingcap/tidb)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+- **[TiDB](https://github.com/pingcap/tidb)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
   Open-source distributed MySQL-compatible HTAP database orchestrated by Placement Driver (`PD`) for automatic region scheduling, load balancing, and online DDL changes.
 
-- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Cloud-native distributed SQL database built on Raft consensus for automatic sharding, self-healing node recovery, and multi-region ACID transactions.
 
-- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+- **[Dragonfly](https://github.com/dragonflydb/dragonfly)** [![GitHub_Stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
   High-throughput, multi-threaded in-memory database supporting clustered hash-slot partitioning, replica promotion, and Redis-compatible APIs.
 
-- **[HashiCorp Consul](https://github.com/hashicorp/consul)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/consul?style=social&color=white)](https://github.com/hashicorp/consul/stargazers)  
+- **[HashiCorp Consul](https://github.com/hashicorp/consul)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/consul?style=social&color=white)](https://github.com/hashicorp/consul/stargazers)  
   Distributed service-discovery and consensus store used by database orchestrators for health checking, leader election, and dynamic topology routing.
 
-- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
+- **[Valkey](https://github.com/valkey-io/valkey)** [![GitHub_Stars](https://img.shields.io/github/stars/valkey-io/valkey?style=social&color=white)](https://github.com/valkey-io/valkey/stargazers)  
   Open-source, Linux Foundation-backed in-memory data store supporting clustered hash-slot partitioning, automated failover, and multi-threaded I/O.
 
-- **[Vitess (CNCF)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (CNCF)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF-graduated database clustering and horizontal sharding orchestrator for scaling massive MySQL deployments on Kubernetes with transparent query routing and online resharding.
 
-- **[ScyllaDB](https://github.com/scylladb/scylladb)** [![GitHub stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
+- **[ScyllaDB](https://github.com/scylladb/scylladb)** [![GitHub_Stars](https://img.shields.io/github/stars/scylladb/scylladb?style=social&color=white)](https://github.com/scylladb/scylladb/stargazers)  
   Ultra-low-latency, shard-per-core distributed NoSQL database (Apache Cassandra compatible) featuring autonomous workload prioritization, incremental repair, and self-balancing clusters.
 
-- **[Citus (PostgreSQL Extension)](https://github.com/citusdata/citus)** [![GitHub stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
+- **[Citus (PostgreSQL Extension)](https://github.com/citusdata/citus)** [![GitHub_Stars](https://img.shields.io/github/stars/citusdata/citus?style=social&color=white)](https://github.com/citusdata/citus/stargazers)  
   Open-source extension transforming PostgreSQL into a distributed, horizontally sharded database cluster capable of parallelizing multi-tenant and analytical queries across worker nodes.
 
-- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
+- **[YugabyteDB](https://github.com/yugabyte/yugabyte-db)** [![GitHub_Stars](https://img.shields.io/github/stars/yugabyte/yugabyte-db?style=social&color=white)](https://github.com/yugabyte/yugabyte-db/stargazers)  
   Cloud-native distributed PostgreSQL-compatible SQL database built on Raft consensus for automatic tablet splitting, multi-zone replication, and self-healing recovery.
 
-- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF-incubating Kubernetes operator for PostgreSQL managing the full cluster lifecycle—automated primary/standby failover, quorum synchronous replication, rolling updates, and S3 WAL archiving.
 
-- **[Patroni (Zalando)](https://github.com/zalando/patroni)** [![GitHub stars](https://img.shields.io/github/stars/zalando/patroni?style=social&color=white)](https://github.com/zalando/patroni/stargazers)  
+- **[Patroni (Zalando)](https://github.com/zalando/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/patroni?style=social&color=white)](https://github.com/zalando/patroni/stargazers)  
   Battle-tested open-source High Availability orchestrator for PostgreSQL using Python and distributed consensus stores (etcd, Consul, ZooKeeper) for automated leader election and failover.
 
-- **[Chaos Mesh](https://github.com/chaos-mesh/chaos-mesh)** [![GitHub stars](https://img.shields.io/github/stars/chaos-mesh/chaos-mesh?style=social&color=white)](https://github.com/chaos-mesh/chaos-mesh/stargazers)  
+- **[Chaos Mesh](https://github.com/chaos-mesh/chaos-mesh)** [![GitHub_Stars](https://img.shields.io/github/stars/chaos-mesh/chaos-mesh?style=social&color=white)](https://github.com/chaos-mesh/chaos-mesh/stargazers)  
   Cloud-native chaos engineering platform for Kubernetes used to test database cluster failover, disk latency, and network partitions.
 
-- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+- **[ProxySQL](https://github.com/sysown/proxysql)** [![GitHub_Stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
   High-performance, protocol-aware MySQL proxy managing read/write query splitting, connection multiplexing, and seamless failover routing.
 
-- **[Strimzi](https://github.com/strimzi/strimzi-kafka-operator)** [![GitHub stars](https://img.shields.io/github/stars/strimzi/strimzi-kafka-operator?style=social&color=white)](https://github.com/strimzi/strimzi-kafka-operator/stargazers)  
+- **[Strimzi](https://github.com/strimzi/strimzi-kafka-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/strimzi/strimzi-kafka-operator?style=social&color=white)](https://github.com/strimzi/strimzi-kafka-operator/stargazers)  
   CNCF-incubating Kubernetes operator orchestrating Apache Kafka clusters, KRaft controllers, Kafka Connect, and MirrorMaker 2 declaratively via GitOps custom resources.
 
-- **[Orchestrator](https://github.com/openark/orchestrator)** [![GitHub stars](https://img.shields.io/github/stars/openark/orchestrator?style=social&color=white)](https://github.com/openark/orchestrator/stargazers)  
+- **[Orchestrator](https://github.com/openark/orchestrator)** [![GitHub_Stars](https://img.shields.io/github/stars/openark/orchestrator?style=social&color=white)](https://github.com/openark/orchestrator/stargazers)  
   High-availability MySQL replication topology manager and visualizer supporting automated master failover, topology refactoring, and Raft-backed high availability.
 
-- **[LitmusChaos](https://github.com/litmuschaos/litmus)** [![GitHub stars](https://img.shields.io/github/stars/litmuschaos/litmus?style=social&color=white)](https://github.com/litmuschaos/litmus/stargazers)  
+- **[LitmusChaos](https://github.com/litmuschaos/litmus)** [![GitHub_Stars](https://img.shields.io/github/stars/litmuschaos/litmus?style=social&color=white)](https://github.com/litmuschaos/litmus/stargazers)  
   CNCF-incubating chaos engineering framework for validating database cluster resilience and automated recovery under real-world failure scenarios.
 
-- **[Zalando Postgres Operator](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+- **[Zalando Postgres Operator](https://github.com/zalando/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
   Production-proven Kubernetes operator built atop Patroni and Spilo automating clustered PostgreSQL provisioning, PgBouncer connection pooling, and declarative role/database management.
 
-- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
+- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
   Reliable, parallel cluster backup and restore tool supporting S3 WAL archiving and rapid standby replica bootstrapping across large PostgreSQL clusters.
 
-- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+- **[PgBouncer](https://github.com/pgbouncer/pgbouncer)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
   Lightweight connection pooler for PostgreSQL reducing connection overhead and enabling graceful traffic draining during cluster failovers.
 
-- **[Crunchy Postgres Operator (PGO)](https://github.com/CrunchyData/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
+- **[Crunchy Postgres Operator (PGO)](https://github.com/CrunchyData/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
   Enterprise-grade open-source Kubernetes operator automating declarative PostgreSQL clusters, pgBackRest disaster recovery, TLS certificate rotation, and PgBouncer pooling.
 
-- **[KubeBlocks](https://github.com/apecloud/kubeblocks)** [![GitHub stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
+- **[KubeBlocks](https://github.com/apecloud/kubeblocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
   Cloud-native open-source database orchestration control plane on Kubernetes managing cluster lifecycle, backups, scaling, and failover across 35+ engines (PostgreSQL, MySQL, MongoDB, Redis, Kafka, ClickHouse).
 
-- **[StackGres](https://github.com/ongres/stackgres)** [![GitHub stars](https://img.shields.io/github/stars/ongres/stackgres?style=social&color=white)](https://github.com/ongres/stackgres/stargazers)  
+- **[StackGres](https://github.com/ongres/stackgres)** [![GitHub_Stars](https://img.shields.io/github/stars/ongres/stackgres?style=social&color=white)](https://github.com/ongres/stackgres/stargazers)  
   Full-stack PostgreSQL distribution and Kubernetes operator bundling Patroni, Envoy, PgBouncer, pgBackRest, and Prometheus monitoring into a single declarative platform.
 
-- **[TiDB Operator](https://github.com/pingcap/tidb-operator)** [![GitHub stars](https://img.shields.io/github/stars/pingcap/tidb-operator?style=social&color=white)](https://github.com/pingcap/tidb-operator/stargazers)  
+- **[TiDB Operator](https://github.com/pingcap/tidb-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/pingcap/tidb-operator?style=social&color=white)](https://github.com/pingcap/tidb-operator/stargazers)  
   Kubernetes operator for automating the deployment, scaling, rolling upgrades, and backup/restore of distributed TiDB clusters.
 
-- **[Percona Monitoring and Management (PMM)](https://github.com/percona/pmm)** [![GitHub stars](https://img.shields.io/github/stars/percona/pmm?style=social&color=white)](https://github.com/percona/pmm/stargazers)  
+- **[Percona Monitoring and Management (PMM)](https://github.com/percona/pmm)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/pmm?style=social&color=white)](https://github.com/percona/pmm/stargazers)  
   Open-source database observability platform for Query Analytics (QAN), replication lag tracking, and cluster diagnostics across Postgres, MySQL, and MongoDB.
 
-- **[MariaDB Operator](https://github.com/mariadb-operator/mariadb-operator)** [![GitHub stars](https://img.shields.io/github/stars/mariadb-operator/mariadb-operator?style=social&color=white)](https://github.com/mariadb-operator/mariadb-operator/stargazers)  
+- **[MariaDB Operator](https://github.com/mariadb-operator/mariadb-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/mariadb-operator/mariadb-operator?style=social&color=white)](https://github.com/mariadb-operator/mariadb-operator/stargazers)  
   Cloud-native Kubernetes operator for declaratively running and orchestrating highly available MariaDB Galera and replication clusters.
 
-- **[Percona Everest](https://github.com/percona/everest)** [![GitHub stars](https://img.shields.io/github/stars/percona/everest?style=social&color=white)](https://github.com/percona/everest/stargazers)  
+- **[Percona Everest](https://github.com/percona/everest)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/everest?style=social&color=white)](https://github.com/percona/everest/stargazers)  
   Open-source private DBaaS and cluster orchestration UI/API enabling platform teams to declaratively deploy, scale, and monitor HA PostgreSQL, MySQL, and MongoDB clusters on Kubernetes.
 
-- **[Percona Operator for PostgreSQL](https://github.com/percona/percona-postgresql-operator)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-postgresql-operator?style=social&color=white)](https://github.com/percona/percona-postgresql-operator/stargazers)  
+- **[Percona Operator for PostgreSQL](https://github.com/percona/percona-postgresql-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-postgresql-operator?style=social&color=white)](https://github.com/percona/percona-postgresql-operator/stargazers)  
   Production-grade open-source Kubernetes operator automating HA PostgreSQL clusters, automated backups, and zero-downtime upgrades.
 
 ---
